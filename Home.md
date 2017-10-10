@@ -1,8 +1,8 @@
 # Python
-* Python: `sudo apt-get install python`<br>
-* Python3:`sudo apt-get install python3`<br>
-* For Python 2.x pip:`sudo apt-get install python-pip`<br>
-* For Python 3.x pip:`sudo apt-get install python3-pip`<br>
+* Python: `$ sudo apt-get install python`<br>
+* Python3:`$ sudo apt-get install python3`<br>
+* For Python 2.x pip:`$ sudo apt-get install python-pip`<br>
+* For Python 3.x pip:`$ sudo apt-get install python3-pip`<br>
 * pip upgrade:`pip install --upgrade pip`<br>
 
 # Virtualenc
@@ -12,8 +12,8 @@ Install:<br>
 Create the virtualenv:<br>
 `$ virtualenv -p $( which python3.4 ) .lpvenv`<br><br>
 Active the virtualenv:<br>
-`source .{virtualname}\bin\active`<br><br>
+`$ source .{virtualname}\bin\active`<br><br>
 Deavtice the virtual"<br>
-`deactive`
+`$ deactive`
 
 
