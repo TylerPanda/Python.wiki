@@ -8,6 +8,12 @@
 # Virtualenc
 Install:<br>
 `$ sudo apt-get install python-virtualenv`<br>
-`$ sudo pip install virtualenv # sudo may by optional`<br>
+`$ sudo pip install virtualenv # sudo may by optional`<br><br>
+Create the virtualenv:<br>
+`$ virtualenv -p $( which python3.4 ) .lpvenv`<br><br>
+Active the virtualenv:<br>
+`source .{virtualname}\bin\active`<br><br>
+Deavtice the virtual"<br>
+`deactive`
 
 
