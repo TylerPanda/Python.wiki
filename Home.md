@@ -10,7 +10,9 @@ Install:<br>
 `$ sudo apt-get install python-virtualenv`<br>
 `$ sudo pip install virtualenv # sudo may by optional`<br><br>
 Create the virtualenv:<br>
-`$ virtualenv -p $( which python3.4 ) .lpvenv`<br><br>
+`$ virtualenv -p $( which python3.4 ) .lpvenv`<br>
+IF there is the problem about: `zipimport.ZipImportError: can't decompress data; zlib not available in ubuntu`<br> 
+Plrase, install this first: `sudo apt-get install zlib1g-dev`<br><br>
 Active the virtualenv:<br>
 `$ source .{virtualname}\bin\active`<br><br>
 Deavtice the virtual"<br>
