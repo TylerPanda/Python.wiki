@@ -20,8 +20,9 @@ _pip is configured with locations that require TLS/SSL, however the ssl module i
 Plrase, install this: `sudo apt-get install python3-dev libffi-dev libssl-dev`<br>
 <br>
 Then, install python3.6 with root privilege, again<br>
-`/.configure`<br>
-`make`<br>
+`sudo ./configure`<br>
+`sudo ./configure --enable-optimizations`<br>
+`sudo make -j8`<br>
 `make test`<br>
 `make altinstall`<br>
 <br>
