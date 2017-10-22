@@ -23,8 +23,12 @@ Then, install python3.6 with root privilege, again<br>
 `make altinstall`<br>
 <br>
 Active the virtualenv:<br>
-`$ source .{virtualname}\bin\active`<br><br>
+`$ source .{virtualName}\bin\active`<br><br>
 Deavtice the virtual"<br>
 `$ deactive`
+
+# Django
+Create a django project<br>
+`django-admin startproject {projectName}`<br>
 
 
