@@ -15,6 +15,10 @@ Create the virtualenv:<br>
 IF there is the following problem in python3.6:<br> 
 _zipimport.ZipImportError: can't decompress data; zlib not available in ubuntu_ <br>
 <br> 
+
+_pip is configured with locations that require TLS/SSL, however the ssl module in Python is not available. <br>
+`sudo apt-get install python3-dev libffi-dev libssl-dev`<br>
+<br>
 Plrase, install this first: `sudo apt-get install zlib1g-dev`<br>
 Then, install python3.6 with root privilege, again<br>
 `/.configure`<br>
