@@ -35,4 +35,10 @@ Deavtice the virtual"<br>
 Create a django project<br>
 `django-admin startproject {projectName}`<br>
 
+If there is the following problem:
+django.core.exceptions.ImproperlyConfigured: Error loading either pysqlite2 or sqlite3 modules (tried in that order): No module named '_sqlite3'<br>
+Please install:<br>
+`sudo apt-get install python-sqlite`<br>
+
+
 
