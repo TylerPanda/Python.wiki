@@ -11,10 +11,16 @@ Install:<br>
 `$ sudo pip install virtualenv # sudo may by optional`<br><br>
 Create the virtualenv:<br>
 `$ virtualenv -p $( which python3.4 ) .lpvenv`<br>
+<br>
 IF there is the following problem in python3.6:<br> 
 `zipimport.ZipImportError: can't decompress data; zlib not available in ubuntu`<br> 
 Plrase, install this first: `sudo apt-get install zlib1g-dev`<br>
-Then, install python3.6, again<br><br>
+Then, install python3.6 with root privilege, again<br>
+`/.configure`<br>
+`make`<br>
+`make test`<br>
+`make altinstall`<br>
+<br>
 Active the virtualenv:<br>
 `$ source .{virtualname}\bin\active`<br><br>
 Deavtice the virtual"<br>
