@@ -5,10 +5,10 @@
 * For Python 3.x pip:`$ sudo apt-get install python3-pip`<br>
 * pip upgrade:`pip install --upgrade pip`<br>
 
-The problem about `import _tkinter # If this fails your Python may not be configured for Tk`:
-import matplotlib
-matplotlib.use('agg')
-import matplotlib.pyplot as plt
+The problem about import _tkinter # If this fails your Python may not be configured for Tk:
+`import matplotlib`
+`matplotlib.use('agg')`
+`import matplotlib.pyplot as plt`
 
 # Virtualenc
 Install:<br>
