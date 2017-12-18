@@ -6,9 +6,9 @@
 * pip upgrade:`pip install --upgrade pip`<br>
 
 The problem about import _tkinter # If this fails your Python may not be configured for Tk:
-`import matplotlib`
-`matplotlib.use('agg')`
-`import matplotlib.pyplot as plt`
+`import matplotlib`<br>
+`matplotlib.use('agg')`<br>
+`import matplotlib.pyplot as plt`<br>
 
 # Virtualenc
 Install:<br>
