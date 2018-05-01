@@ -47,16 +47,17 @@ Please install:<br>
 
 # PostgreSQL
 **Install PostgreSQL**<br>
-`sudo apt-get install postgresql`<br>
+`sudo apt-get install postgresql`<br><br>
 **Set root user credentials**<br>
 Login to PostgreSQL shell using the command<br>
-`sudo -u postgres psql`<br>
+`sudo -u postgres psql`<br><br>
 Then set root user credentials using the command<br>
-`ALTER USER postgres PASSWORD 'newpassword';`<br>
+`ALTER USER postgres PASSWORD 'newpassword';`<br><br>
 You can now exit the PostgreSQL shell using the command `\q`.<br>
-Henceforth you can login to the PostgreSQL shell using the command<br>
-`psql -U postgres -h localhost`<br>**Install pgAdmin**<br>
-`sudo apt-get install pgadmin3`<br>
+You can login to the PostgreSQL shell using the command<br>
+`psql -U postgres -h localhost`<br>
+**Install pgAdmin**<br>
+`sudo apt-get install pgadmin3`<br><br>
 
 
 
