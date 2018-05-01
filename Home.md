@@ -45,5 +45,19 @@ django.core.exceptions.ImproperlyConfigured: Error loading either pysqlite2 or s
 Please install:<br>
 `sudo apt-get install python-sqlite`<br>
 
+# PostgreSQL
+**Install PostgreSQL**<br>
+`sudo apt-get install postgresql`<br>
+**Set root user credentials**<br>
+Login to PostgreSQL shell using the command<br>
+`sudo -u postgres psql`<br>
+Then set root user credentials using the command<br>
+`ALTER USER postgres PASSWORD 'newpassword';`<br>
+You can now exit the PostgreSQL shell using the command `\q`.<br>
+Henceforth you can login to the PostgreSQL shell using the command<br>
+`psql -U postgres -h localhost`<br>**Install pgAdmin**<br>
+`sudo apt-get install pgadmin3`<br>
+
+
 
 
