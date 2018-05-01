@@ -53,9 +53,9 @@ Login to PostgreSQL shell using the command<br>
 `sudo -u postgres psql`<br><br>
 Then set root user credentials using the command<br>
 `ALTER USER postgres PASSWORD 'newpassword';`<br><br>
-You can now exit the PostgreSQL shell using the command `\q`.<br>
-You can login to the PostgreSQL shell using the command<br>
-`psql -U postgres -h localhost`<br>
+You can now exit the PostgreSQL shell using the command<br> `\q`.<br><br>
+You can login to the PostgreSQL shell using the command<br><br>
+`psql -U postgres -h localhost`<br><br>
 **Install pgAdmin**<br>
 `sudo apt-get install pgadmin3`<br><br>
 
