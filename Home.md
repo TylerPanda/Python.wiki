@@ -59,6 +59,8 @@ You can login to the PostgreSQL shell using the command<br><br>
 **Install pgAdmin**<br>
 `sudo apt-get install pgadmin3`<br><br>
 
+Reference: https://askubuntu.com/questions/831262/how-to-install-pgadmin-4-in-desktop-mode-on-ubuntu?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
+
 
 
 
